@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Formular de contact</title>
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+<header>
+<h1>Contact</h1>
+<nav class="topnav">
+            <div class="nav-links">
+                <a href="index.html">HOME</a>
+                <a href="cv.html">CV</a>
+                <a href="portofoliu.html">Portofoliu</a>
+                <a href="contact.html" class="active">Formular de contact</a>
+            </div>
+            <div class="logo">
+                <a href="index.html" class="logo-text" style="text-decoration: none; color: white;">Maia M.</a>
+            </div>
+        </nav>
+</header>
+
+<main class="container">
+<section class="content-section">
+<h2>Trimite un mesaj</h2>
+<form action="mailto:maia.maneca1@gmail.com" method="get" >
+<p>
+<label for="email">Email:</label><br>
+<input type="email" id="email" name="email" required>
+</p>
+<p>
+<label for="subject">Subiect:</label><br>
+<input type="text" id="subject" name="subject" required>
+</p>
+<p>
+<label for="body">Mesaj:</label><br>
+<textarea id="body" name="body" rows="6" cols="40" required></textarea>
+</p>
+<p>
+<input type="submit" value="Trimite mesajul"><br><br>
+<button type="reset">Resetare</button>
+</p>
+</form>
+</section>
+
+</main>
+
+<footer>
+        <div class="footer-container">
+            <div class="icons">
+                <a href="https://facebook.com">Facebook</a>
+                <a href="https://twitter.com">Twitter</a>
+                <a href="mailto:maia.maneca1@gmail.com">Email</a>
+            </div>
+            <div class="copyright">&copy; Maia Maneca 2026</div>
+        </div>
+    </footer>
+</body>
+</html>
